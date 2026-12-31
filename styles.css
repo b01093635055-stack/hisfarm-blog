@@ -869,6 +869,8 @@ button { font-family: inherit; }
   white-space: nowrap;
   margin-top: 2px;
 }
+.post-body figure.photo-real figcaption .num { background: var(--gold); color: var(--green-deep); }
+.post-body figure.photo-ai figcaption .num { background: #5D6B63; }
 .photo-save-wrap { padding: 8px 16px 14px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .photo-save {
   display: inline-flex;
