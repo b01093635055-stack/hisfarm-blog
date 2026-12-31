@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://b01093635055-stack.github.io/hisfarm-blog/sitemap.xml
